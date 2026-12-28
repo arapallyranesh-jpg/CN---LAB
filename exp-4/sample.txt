@@ -1,0 +1,7 @@
+Hello!
+
+This is my Computer Networks Lab Experiment 4.
+
+This experiment demonstrates TCP-based file transfer using Python socket programming.
+
+File transfer completed successfully.
